@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Programowanie_3_studia/1.0.0": {
+        "runtime": {
+          "Programowanie_3_studia.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Programowanie_3_studia/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

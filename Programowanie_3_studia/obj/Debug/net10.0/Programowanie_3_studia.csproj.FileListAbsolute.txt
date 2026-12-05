@@ -1,0 +1,15 @@
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\bin\Debug\net10.0\Programowanie_3_studia.exe
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\bin\Debug\net10.0\Programowanie_3_studia.deps.json
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\bin\Debug\net10.0\Programowanie_3_studia.runtimeconfig.json
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\bin\Debug\net10.0\Programowanie_3_studia.dll
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\bin\Debug\net10.0\Programowanie_3_studia.pdb
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.AssemblyInfoInputs.cache
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.AssemblyInfo.cs
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.csproj.CoreCompileInputs.cache
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.sourcelink.json
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.dll
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\refint\Programowanie_3_studia.dll
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.pdb
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\Programowanie_3_studia.genruntimeconfig.cache
+C:\Users\adamw\studia\programowanie3\RiderProjects1\Programowanie_3_studia\Programowanie_3_studia\obj\Debug\net10.0\ref\Programowanie_3_studia.dll

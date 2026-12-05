@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Programowanie_3_studia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a525158e1c6c9f8b4c16db9da1a7406ff2c9032")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Programowanie_3_studia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Programowanie_3_studia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
