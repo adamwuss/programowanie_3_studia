@@ -1,0 +1,392 @@
+<?xml version = '1.0' encoding = 'UTF-8' ?>
+<XMI xmi.version = '1.2' xmlns:UML = 'org.omg.xmi.namespace.UML' timestamp = 'Sat Nov 21 12:00:00 CET 2026'>
+  <XMI.header><XMI.documentation><XMI.exporter>ArgoUML (using Netbeans XMI Writer version 1.0)</XMI.exporter><XMI.exporterVersion>0.34(6) revised on $Date: 2010-01-11 22:20:14 +0100 (Mon, 11 Jan 2010) $ </XMI.exporterVersion></XMI.documentation><XMI.metamodel xmi.name="UML" xmi.version="1.4"/></XMI.header>
+  <XMI.content>
+    <UML:Model xmi.id = 'mdl0038' name = 'Projekt6_Tlumacz' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+      <UML:Namespace.ownedElement>
+        <UML:Stereotype xmi.id = 'st0024' name = 'create' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Stereotype.baseClass>BehavioralFeature</UML:Stereotype.baseClass>
+        </UML:Stereotype>
+        <UML:Stereotype xmi.id = 'st0025' name = 'event' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Stereotype.baseClass>Attribute</UML:Stereotype.baseClass>
+        </UML:Stereotype>
+        <UML:DataType xmi.id = 'dt0012' name = 'DateTime' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0013' name = 'Dictionary&lt;Klient, double&gt;' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0014' name = 'Dictionary&lt;Klient, int&gt;' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0015' name = 'EventHandler&lt;NieznaneSlowoEventArgs&gt;' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0016' name = 'IEnumerable&lt;Zlecenie&gt;' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0017' name = 'List&lt;string&gt;' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0018' name = 'bool' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0019' name = 'int' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0020' name = 'object' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0021' name = 'string' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0022' name = 'string[]' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:DataType xmi.id = 'dt0023' name = 'void' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'/>
+        <UML:Class xmi.id = 'cls0001' name = 'Slowo' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0039' name = 'Polskie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0040' name = 'Angielskie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0041' name = 'Slowo' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0042' name = 'polskie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0043' name = 'angielskie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0002' name = 'Slownik' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Operation xmi.id = 'op0044' name = 'Slownik' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0045' name = 'Dodaj' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0046' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0047' name = 'slowo' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0001'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0048' name = 'Zawiera' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0049' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0018'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0050' name = 'polskie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0051' name = 'Tlumacz' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0052' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0053' name = 'polskie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0003' name = 'Tekst' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0054' name = 'Tresc' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0055' name = 'NazwaPliku' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0056' name = 'Dlugosc' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0019'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0057' name = 'Tekst' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0058' name = 'tresc' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0059' name = 'nazwaPliku' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0060' name = 'PodzielNaSlowa' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0061' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0022'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0004' name = 'Klient' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0062' name = 'Id' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0019'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0063' name = 'Imie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0064' name = 'Nazwisko' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0065' name = 'Klient' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0066' name = 'id' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0019'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0067' name = 'imie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0068' name = 'nazwisko' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0069' name = 'DodajZlecenie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0070' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0071' name = 'zlecenie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0005'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0005' name = 'Zlecenie' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0072' name = 'Id' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0019'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0073' name = 'DataZlecenia' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0012'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0074' name = 'Status' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:Enumeration xmi.idref='enm0011'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0075' name = 'Zlecenie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0076' name = 'id' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0019'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0077' name = 'klient' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0004'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0078' name = 'oryginal' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0003'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0006' name = 'Tlumacz' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0079' name = 'NieznaneSlowo' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0025'/></UML:ModelElement.stereotype>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0015'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0080' name = 'Tlumacz' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0081' name = 'slownik' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0002'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0082' name = 'Przetlumacz' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0083' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0018'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0084' name = 'zlecenie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0005'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0085' name = 'OnNieznaneSlowo' visibility = 'protected' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0086' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0087' name = 'e' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0007'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0007' name = 'NieznaneSlowoEventArgs' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:GeneralizableElement.generalization><UML:Generalization xmi.idref = 'ge0034'/></UML:GeneralizableElement.generalization>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0088' name = 'Slowo' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0089' name = 'Pozycja' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0019'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Attribute xmi.id = 'at0090' name = 'NazwaPliku' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0021'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0091' name = 'NieznaneSlowoEventArgs' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0092' name = 'slowo' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0093' name = 'pozycja' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0019'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0094' name = 'nazwaPliku' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0008' name = 'EventArgs' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0009' name = 'MenedzerPlikow' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Operation xmi.id = 'op0095' name = 'OdczytajTekst' visibility = 'public' isSpecification = 'false' ownerScope = 'classifier' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0096' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:Class xmi.idref='cls0003'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0097' name = 'sciezka' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0098' name = 'ZapiszTekst' visibility = 'public' isSpecification = 'false' ownerScope = 'classifier' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0099' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0100' name = 'sciezka' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0101' name = 'tekst' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0003'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Class xmi.id = 'cls0010' name = 'BiuroTlumaczen' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false' isActive = 'false'>
+          <UML:Classifier.feature>
+            <UML:Attribute xmi.id = 'at0102' name = 'bledy' visibility = 'private' isSpecification = 'false' ownerScope = 'instance' changeability = 'changeable' targetScope = 'instance'>
+              <UML:StructuralFeature.type><UML:DataType xmi.idref='dt0017'/></UML:StructuralFeature.type>
+            </UML:Attribute>
+            <UML:Operation xmi.id = 'op0103' name = 'BiuroTlumaczen' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:ModelElement.stereotype><UML:Stereotype xmi.idref = 'st0024'/></UML:ModelElement.stereotype>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0104' name = 'tlumacz' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0006'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0105' name = 'DodajKlienta' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0106' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0107' name = 'klient' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0004'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0108' name = 'PrzyjmijZlecenie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0109' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:Class xmi.idref='cls0005'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0110' name = 'klient' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0004'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0111' name = 'sciezkaWej' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0112' name = 'WykonajZlecenie' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0113' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0114' name = 'zlecenie' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0005'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0115' name = 'sciezkaWyj' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0021'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0116' name = 'Tlumacz_NieznaneSlowo' visibility = 'private' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0117' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0023'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0118' name = 'sender' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:DataType xmi.idref='dt0020'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0119' name = 'e' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0007'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0120' name = 'LiczbaTekstowNaKlienta' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0121' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0014'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0122' name = 'SredniaDlugoscNaKlienta' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0123' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0013'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0124' name = 'ZleceniaKlienta' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0125' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0016'/></UML:Parameter.type></UML:Parameter>
+                <UML:Parameter xmi.id = 'pa0126' name = 'klient' isSpecification = 'false' kind = 'in'><UML:Parameter.type><UML:Class xmi.idref='cls0004'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+            <UML:Operation xmi.id = 'op0127' name = 'ZleceniaZBledem' visibility = 'public' isSpecification = 'false' ownerScope = 'instance' isQuery = 'false' concurrency = 'sequential' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+              <UML:BehavioralFeature.parameter>
+                <UML:Parameter xmi.id = 'pa0128' name = 'return' isSpecification = 'false' kind = 'return'><UML:Parameter.type><UML:DataType xmi.idref='dt0016'/></UML:Parameter.type></UML:Parameter>
+              </UML:BehavioralFeature.parameter>
+            </UML:Operation>
+          </UML:Classifier.feature>
+        </UML:Class>
+        <UML:Enumeration xmi.id = 'enm0011' name = 'StatusZlecenia' visibility = 'public' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Enumeration.literal>
+            <UML:EnumerationLiteral xmi.id = 'el0129' name = 'Nowe' isSpecification = 'false'/>
+            <UML:EnumerationLiteral xmi.id = 'el0130' name = 'Przetlumaczone' isSpecification = 'false'/>
+            <UML:EnumerationLiteral xmi.id = 'el0131' name = 'Blad' isSpecification = 'false'/>
+          </UML:Enumeration.literal>
+        </UML:Enumeration>
+        <UML:Association xmi.id = 'as0026' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0132' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'aggregate' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0133'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0134' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0010'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0135' name = 'klienci' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0136'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0137' lower = '0' upper = '-1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0004'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0027' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0138' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'composite' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0139'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0140' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0010'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0141' name = 'zlecenia' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0142'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0143' lower = '0' upper = '-1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0005'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0028' name = 'subskrybuje NieznaneSlowo' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0144' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'composite' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0145'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0146' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0010'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0147' name = 'tlumacz' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0148'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0149' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0006'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0029' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0150' name = 'klient' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0151'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0152' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0004'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0153' name = 'zlecenia' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0154'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0155' lower = '0' upper = '-1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0005'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0030' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0156' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'composite' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0157'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0158' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0005'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0159' name = 'oryginal' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0160'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0161' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0003'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0031' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0162' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'composite' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0163'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0164' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0005'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0165' name = 'tlumaczenie' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0166'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0167' lower = '0' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0003'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0032' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0168' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'aggregate' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0169'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0170' lower = '0' upper = '-1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0006'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0171' name = 'slownik' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0172'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0173' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0002'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Association xmi.id = 'as0033' name = '' isSpecification = 'false' isRoot = 'false' isLeaf = 'false' isAbstract = 'false'>
+          <UML:Association.connection>
+            <UML:AssociationEnd xmi.id = 'ae0174' name = '' visibility = 'public' isSpecification = 'false' isNavigable = 'false' ordering = 'unordered' aggregation = 'composite' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0175'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0176' lower = '1' upper = '1'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0002'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+            <UML:AssociationEnd xmi.id = 'ae0177' name = 'slowa' visibility = 'public' isSpecification = 'false' isNavigable = 'true' ordering = 'unordered' aggregation = 'none' targetScope = 'instance' changeability = 'changeable'>
+              <UML:AssociationEnd.multiplicity><UML:Multiplicity xmi.id = 'mu0178'><UML:Multiplicity.range><UML:MultiplicityRange xmi.id = 'mr0179' lower = '8' upper = '8'/></UML:Multiplicity.range></UML:Multiplicity></UML:AssociationEnd.multiplicity>
+              <UML:AssociationEnd.participant><UML:Class xmi.idref='cls0001'/></UML:AssociationEnd.participant>
+            </UML:AssociationEnd>
+          </UML:Association.connection>
+        </UML:Association>
+        <UML:Generalization xmi.id = 'ge0034' isSpecification = 'false'>
+          <UML:Generalization.child><UML:Class xmi.idref='cls0007'/></UML:Generalization.child>
+          <UML:Generalization.parent><UML:Class xmi.idref='cls0008'/></UML:Generalization.parent>
+        </UML:Generalization>
+        <UML:Dependency xmi.id = 'de0035' name = 'zgłasza' isSpecification = 'false'>
+          <UML:Dependency.client><UML:Class xmi.idref='cls0006'/></UML:Dependency.client>
+          <UML:Dependency.supplier><UML:Class xmi.idref='cls0007'/></UML:Dependency.supplier>
+        </UML:Dependency>
+        <UML:Dependency xmi.id = 'de0036' name = 'używa' isSpecification = 'false'>
+          <UML:Dependency.client><UML:Class xmi.idref='cls0010'/></UML:Dependency.client>
+          <UML:Dependency.supplier><UML:Class xmi.idref='cls0009'/></UML:Dependency.supplier>
+        </UML:Dependency>
+        <UML:Dependency xmi.id = 'de0037' name = '' isSpecification = 'false'>
+          <UML:Dependency.client><UML:Class xmi.idref='cls0005'/></UML:Dependency.client>
+          <UML:Dependency.supplier><UML:Enumeration xmi.idref='enm0011'/></UML:Dependency.supplier>
+        </UML:Dependency>
+      </UML:Namespace.ownedElement>
+    </UML:Model>
+  </XMI.content>
+</XMI>
