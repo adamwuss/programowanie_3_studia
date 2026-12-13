@@ -18,15 +18,7 @@ public static class FileManager
     public static WordDictionary ReadDictionary(string path)
     {
         var json = File.ReadAllText(path);
-        var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-        var words = JsonSerializer.Deserialize<List<Word>>(json, options)!;
-
-        var dictionary = new WordDictionary();
-        foreach (var word in words)
-        {
-            dictionary.Add(word);
-        }
-
-        return dictionary;
+        var translations = JsonSerializer.Deserialize<Dictionary<string, string>>(json)!;
+        return new WordDictionary(translations);
     }
 }

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1026" viewBox="0 0 1560 1026" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="960" viewBox="0 0 1560 960" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <defs><marker id="open" markerWidth="13" markerHeight="13" refX="11" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L11,5 L0,10" fill="none" stroke="#000"/></marker><marker id="tri" markerWidth="21" markerHeight="21" refX="15" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L15,8 L0,16 Z" fill="#fff" stroke="#000"/></marker><marker id="dia_c" markerWidth="21" markerHeight="13" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#000" stroke="#000"/></marker><marker id="dia_a" markerWidth="21" markerHeight="13" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#000"/></marker></defs>
-<text x="1539" y="1018" text-anchor="end" font-size="11" fill="#555">Projekt 6 – tłumacz PL→EN (C#) · diagram klas UML</text>
+<text x="1539" y="952" text-anchor="end" font-size="11" fill="#555">Projekt 6 – tłumacz PL→EN (C#) · diagram klas UML</text>
 <line x1="388.5" y1="90.6" x2="520.0" y2="98.5" stroke="#000" stroke-dasharray="6,4" marker-end="url(#open)"/>
 <text x="454.2" y="88.6" text-anchor="middle" font-style="italic">«uses»</text>
 <line x1="969.8" y1="103.0" x2="1210.0" y2="93.3" stroke="#000" stroke-dasharray="6,4" marker-end="url(#open)"/>
@@ -22,14 +22,13 @@
 <text x="500.9" y="545.6" text-anchor="end">1</text>
 <text x="496.4" y="671.6" text-anchor="end">1</text>
 <text x="518.4" y="672.4" text-anchor="start">original</text>
-<line x1="1004.0" y1="544.0" x2="1002.7" y2="690.0" stroke="#000" marker-start="url(#dia_a)" marker-end="url(#open)"/>
-<text x="992.8" y="577.9" text-anchor="end">0..*</text>
-<text x="991.9" y="671.9" text-anchor="end">1</text>
-<text x="1013.9" y="672.1" text-anchor="start">dictionary</text>
+<line x1="1023.4" y1="544.0" x2="1067.7" y2="690.0" stroke="#000" marker-start="url(#dia_a)" marker-end="url(#open)"/>
+<text x="1021.6" y="579.9" text-anchor="end">0..*</text>
+<text x="1050.8" y="676.1" text-anchor="end">1</text>
+<text x="1071.9" y="669.8" text-anchor="start">dictionary</text>
 <line x1="882.6" y1="544.0" x2="595.5" y2="690.0" stroke="#000" stroke-dasharray="6,4" marker-end="url(#open)"/>
 <text x="739.0" y="611.0" text-anchor="middle" font-style="italic">«translates»</text>
-<line x1="990.4" y1="782.0" x2="959.8" y2="900.0" stroke="#000" stroke-dasharray="6,4" marker-end="url(#open)"/>
-<text x="1012.4" y="845.0" font-style="italic">«uses»</text>
+
 <text x="949.9" y="250.0" font-style="italic">subscribes UnknownWord ▸</text>
 <rect x="37" y="37" width="354.5" height="92" fill="#d9d9d9"/>
 <rect x="34" y="34" width="354.5" height="92" fill="#fffde8" stroke="#000"/>
@@ -93,24 +92,17 @@
 <text x="398" y="749">+Length : int</text>
 <line x1="390" y1="758" x2="620" y2="758" stroke="#000"/>
 <text x="398" y="773">+«create» Text(content : string)</text>
-<rect x="863" y="693" width="284.7" height="92" fill="#d9d9d9"/>
-<rect x="860" y="690" width="284.7" height="92" fill="#fffde8" stroke="#000"/>
-<text x="1002.35" y="709" text-anchor="middle" font-weight="bold" font-size="12.5">WordDictionary</text>
-<line x1="860" y1="718" x2="1144.7" y2="718" stroke="#000"/>
+<rect x="863" y="693" width="443.4" height="92" fill="#d9d9d9"/>
+<rect x="860" y="690" width="443.4" height="92" fill="#fffde8" stroke="#000"/>
+<text x="1081.7" y="709" text-anchor="middle" font-weight="bold" font-size="12.5">WordDictionary</text>
+<line x1="860" y1="718" x2="1303.4" y2="718" stroke="#000"/>
 <text x="868" y="733">-translations : Dictionary&lt;string, string&gt;</text>
-<line x1="860" y1="742" x2="1144.7" y2="742" stroke="#000"/>
-<text x="868" y="757">+Add(word : Word) : void</text>
+<line x1="860" y1="742" x2="1303.4" y2="742" stroke="#000"/>
+<text x="868" y="757">+«create» WordDictionary(translations : Dictionary&lt;string, string&gt;)</text>
 <text x="868" y="773">+Translate(polishWord : string) : string?</text>
-<rect x="863" y="903" width="180" height="76" fill="#d9d9d9"/>
-<rect x="860" y="900" width="180" height="76" fill="#fffde8" stroke="#000"/>
-<text x="950.0" y="919" text-anchor="middle" font-weight="bold" font-size="12.5">Word</text>
-<line x1="860" y1="928" x2="1040" y2="928" stroke="#000"/>
-<text x="868" y="943">+Polish : string</text>
-<text x="868" y="959">+English : string</text>
-<line x1="860" y1="968" x2="1040" y2="968" stroke="#000"/>
-<path d="M34,900 H420 L434,914 V970 H34 Z" fill="#fffde8" stroke="#000"/>
-<path d="M420,900 V914 H434" fill="none" stroke="#000"/>
-<text x="44" y="920">ToTranslate/Klient_nazwa.txt  →  Translated/Klient_nazwa.txt</text>
-<text x="44" y="938">Klient = część nazwy pliku przed pierwszym „_”</text>
-<text x="44" y="956">Słownik PL→EN: Projekt6_Tlumacz/Data/dictionary.json</text>
+<path d="M34,840 H420 L434,854 V910 H34 Z" fill="#fffde8" stroke="#000"/>
+<path d="M420,840 V854 H434" fill="none" stroke="#000"/>
+<text x="44" y="860">ToTranslate/Klient_nazwa.txt  →  Translated/Klient_nazwa.txt</text>
+<text x="44" y="878">Klient = część nazwy pliku przed pierwszym „_”</text>
+<text x="44" y="896">Słownik PL→EN: Projekt6_Tlumacz/Data/dictionary.json</text>
 </svg>

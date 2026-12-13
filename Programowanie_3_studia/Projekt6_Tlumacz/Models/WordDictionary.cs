@@ -2,11 +2,11 @@ namespace Programowanie_3_studia.Projekt6_Tlumacz.Models;
 
 public class WordDictionary
 {
-    private readonly Dictionary<string, string> translations = new();
+    private readonly Dictionary<string, string> translations;
 
-    public void Add(Word word)
+    public WordDictionary(Dictionary<string, string> translations)
     {
-        translations[word.Polish.ToLower()] = word.English;
+        this.translations = translations;
     }
 
     public string? Translate(string polishWord)
